@@ -1,0 +1,22 @@
+
+button {
+    color: hotpink;
+
+    
+}
+
+button:visited {
+    color: mediumpurple;
+}
+
+button:hover, a:active {
+    color: beige;
+}
+
+#move
+{
+    display: flex;
+         justify-content: center;
+              align-items: center; 
+                height: 50vh;
+}
